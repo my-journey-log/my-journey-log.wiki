@@ -112,6 +112,90 @@ userId: number
 ```
 
 
+## User
+
+### 회원가입 (Sign up)
+
+* **URL:** `/api/v1/users/signup`
+* **Method:** `POST`
+
+#### Request Body
+
+```json
+{
+  "email": "test1@example.com",
+  "password": "test1234",
+  "nickname": "testtest",
+  "profileImgUrl": "https://example.com/profile.jpg",
+  "bio": "자기소개입니다."
+}
+```
+
+#### Response
+
+```
+회원가입 성공
+```
+
+### 회원정보 수정 (Update Profile)
+
+* **URL:** `/api/v1/users/me`
+* **Method:** `PATCH`
+
+#### Request Body
+
+```json
+{
+  "nickname": "새닉네임",
+  "profileImgUrl": "https://example.com/my-new-profile.jpg",
+  "bio": "안녕하세요, 자기소개 바꿨어요!"
+}
+```
+
+#### Response
+
+```
+회원 정보 수정 성공
+```
+
+---
+
+## Place API
+
+### 장소 등록 (Create Place)
+
+* **URL:** `/api/v1/places`
+* **Method:** `POST`
+
+#### Request Body
+
+```json
+{
+  "name": "서울타워",
+  "latitude": 37.5512,
+  "longitude": 126.9882,
+  "description": "서울의 명소",
+  "imageUrl": "https://image.com/namsan.jpg",
+  "category": "관광지",
+  "createdBy": 1
+}
+```
+
+#### Response
+
+```json
+{
+  "id": 2,
+  "name": "서울타워",
+  "latitude": 37.5512,
+  "longitude": 126.9882,
+  "description": "서울의 명소",
+  "imageUrl": "https://image.com/namsan.jpg",
+  "category": "관광지",
+  "createdBy": 1
+}
+```
+
 ## Plan
 
 
